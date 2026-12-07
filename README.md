@@ -36,7 +36,7 @@ python .\assemble.py --engine "$engine" --donor "$donor" --output "$plugin"
 组装器只写入新目录。如目标项目已有同名插件，请先备份并移走原目录，或先在空白工程中验证。组装成功后，在同一个 PowerShell 中编译。下例适用于蓝图工程；自有 C++ 编辑器目标的工程可将 UnrealEditor 换成工程的编辑器目标名，例如 ExampleEditor。
 
 ```powershell
-& "$engine\Engine\Build\BatchFiles\Build.bat" UnrealEditor Win64 Development "-Project=$project" -Module=AIAssistant -NoHotReloadFromIDE
+& "$engine\Engine\Build\BatchFiles\Build.bat" UnrealEditor Win64 Development "-Project=$project" -NoHotReloadFromIDE
 ```
 
 插件依赖引擎随附的 EditorToolset、ToolsetRegistry、ModelContextProtocol、PythonScriptPlugin 和 EditorScriptingUtilities。若工程显式禁用了其中某项，请先检查项目插件设置。
