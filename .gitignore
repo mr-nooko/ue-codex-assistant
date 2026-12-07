@@ -1,0 +1,10 @@
+__pycache__/
+node_modules/
+build/
+Binaries/
+Intermediate/
+Saved/
+*.pdb
+*.uproject
+*.uasset
+*.umap

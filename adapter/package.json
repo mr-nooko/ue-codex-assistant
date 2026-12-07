@@ -1,0 +1,8 @@
+{
+  "name": "ue-codex-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@agentclientprotocol/codex-acp": "2.13.0"
+  }
+}

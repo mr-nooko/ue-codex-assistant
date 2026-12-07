@@ -1,0 +1,1830 @@
+{
+  "AIAssistant.uplugin": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/AIAssistant.uplugin",
+      "sha256": "be4a17e1787b34d4c1b02ae1e7fbc7a1fd124a5f37689a80e6752fce8323f2f2"
+    },
+    "operations": [
+      {
+        "copy": [
+          0,
+          18
+        ]
+      },
+      {
+        "insert": [
+          0,
+          1
+        ]
+      },
+      {
+        "copy": [
+          19,
+          24
+        ]
+      },
+      {
+        "insert": [
+          1,
+          4
+        ]
+      },
+      {
+        "copy": [
+          25,
+          39
+        ]
+      },
+      {
+        "other": [
+          24,
+          26
+        ]
+      },
+      {
+        "insert": [
+          4,
+          5
+        ]
+      },
+      {
+        "other": [
+          45,
+          48
+        ]
+      },
+      {
+        "insert": [
+          5,
+          7
+        ]
+      },
+      {
+        "copy": [
+          39,
+          41
+        ]
+      },
+      {
+        "insert": [
+          7,
+          8
+        ]
+      }
+    ],
+    "result": "d4fea00cec64022b2560e11c90d804dc5385bcce56d2df6550213f1129c21941",
+    "other": {
+      "version": 59,
+      "path": "Engine/Plugins/Experimental/AIAssistant/AIAssistant.uplugin",
+      "sha256": "2f12651c41080a7903b4c58e95c802b88a54c0b6d9e6a2b56b6dc5db9b9f9f53"
+    }
+  },
+  "Config/DefaultAIAssistant.ini": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Config/DefaultAIAssistant.ini",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "Resources/Icon128.png": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Resources/Icon128.png",
+      "sha256": "f7239efaeefbd82de33ebe18518e50de075ea4188a468a9e4991396433d2275f"
+    }
+  },
+  "Resources/Icons/AIAssistant.svg": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Resources/Icons/AIAssistant.svg",
+      "sha256": "7c88f70b43a8f03c9a2edda18812a392f8ccbbd7f8138a09121aa92b4872b217"
+    }
+  },
+  "Resources/Icons/Copy.svg": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Resources/Icons/Copy.svg",
+      "sha256": "440fe92f07fd07289c1db65396e87d3f3ccb527596d00fc8eb6453aabb4db043"
+    }
+  },
+  "Resources/Icons/PlaceholderButtonIcon.svg": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Resources/Icons/PlaceholderButtonIcon.svg",
+      "sha256": "4678708f3db0518d55ba597d9ab4edcbec2e48e19d00daa066ed71ccfd3c2122"
+    }
+  },
+  "Source/AIAssistant/AIAssistant.Build.cs": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/AIAssistant.Build.cs",
+      "sha256": "593d9718e3f63f9fd08825e4b5efca250735173f2a61a49a18401ca716b15d00"
+    },
+    "operations": [
+      {
+        "copy": [
+          0,
+          62
+        ]
+      },
+      {
+        "insert": [
+          0,
+          4
+        ]
+      },
+      {
+        "copy": [
+          62,
+          79
+        ]
+      },
+      {
+        "insert": [
+          4,
+          8
+        ]
+      },
+      {
+        "copy": [
+          79,
+          86
+        ]
+      }
+    ],
+    "result": "6f0fd5da7934d09819ab4b8bc1af78b079a0b5bb5c36b96c6642c86eaad13d4a"
+  },
+  "Source/AIAssistant/Private/AIAssistant.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistant.cpp",
+      "sha256": "8bc8f6dc7922f07284530b2cfd2f357ae254ac70cc0b53b25f8c85a5fb92c854"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistant.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistant.h",
+      "sha256": "8f988f633274ac128ac23551de97f30baed888b7954cca1fbc71a6e4905212de"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantAgentProcess.cpp": {
+    "base": {
+      "version": 59,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantAgentProcess.cpp",
+      "sha256": "0e32b54fa4f2f29aca7e09d7553a221006b0f9e38c44f9c69e46e2065cae6562"
+    },
+    "operations": [
+      {
+        "copy": [
+          0,
+          5
+        ]
+      },
+      {
+        "insert": [
+          0,
+          1
+        ]
+      },
+      {
+        "copy": [
+          6,
+          21
+        ]
+      },
+      {
+        "insert": [
+          1,
+          3
+        ]
+      },
+      {
+        "copy": [
+          23,
+          49
+        ]
+      },
+      {
+        "insert": [
+          3,
+          4
+        ]
+      },
+      {
+        "copy": [
+          50,
+          164
+        ]
+      },
+      {
+        "insert": [
+          4,
+          5
+        ]
+      },
+      {
+        "copy": [
+          165,
+          178
+        ]
+      },
+      {
+        "insert": [
+          5,
+          6
+        ]
+      },
+      {
+        "copy": [
+          179,
+          186
+        ]
+      }
+    ],
+    "result": "ca132c306a24fb68a91255be8ae0a8aae4bf5aef3683c4905f218e26e49613d5"
+  },
+  "Source/AIAssistant/Private/AIAssistantAgentProcess.h": {
+    "base": {
+      "version": 59,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantAgentProcess.h",
+      "sha256": "d453a41d0936ab100c673dd8b30d80c246d5479f518de54c64edcbc7c64a4da9"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantAgentProcessDelegate.cpp": {
+    "base": {
+      "version": 59,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantAgentProcessDelegate.cpp",
+      "sha256": "0fe9248426df9ccfafbb70d4c7ad8f60523859b5827c7b66f87a149d23ed7126"
+    },
+    "operations": [
+      {
+        "copy": [
+          0,
+          7
+        ]
+      },
+      {
+        "insert": [
+          0,
+          1
+        ]
+      },
+      {
+        "copy": [
+          8,
+          25
+        ]
+      },
+      {
+        "insert": [
+          1,
+          4
+        ]
+      },
+      {
+        "copy": [
+          25,
+          52
+        ]
+      },
+      {
+        "insert": [
+          4,
+          5
+        ]
+      },
+      {
+        "copy": [
+          53,
+          54
+        ]
+      },
+      {
+        "insert": [
+          5,
+          6
+        ]
+      },
+      {
+        "copy": [
+          55,
+          60
+        ]
+      },
+      {
+        "insert": [
+          6,
+          7
+        ]
+      },
+      {
+        "copy": [
+          61,
+          62
+        ]
+      },
+      {
+        "insert": [
+          7,
+          8
+        ]
+      },
+      {
+        "copy": [
+          63,
+          68
+        ]
+      },
+      {
+        "insert": [
+          8,
+          9
+        ]
+      },
+      {
+        "copy": [
+          69,
+          70
+        ]
+      },
+      {
+        "insert": [
+          9,
+          10
+        ]
+      },
+      {
+        "copy": [
+          71,
+          76
+        ]
+      },
+      {
+        "insert": [
+          10,
+          11
+        ]
+      },
+      {
+        "copy": [
+          77,
+          78
+        ]
+      },
+      {
+        "insert": [
+          11,
+          12
+        ]
+      },
+      {
+        "copy": [
+          79,
+          82
+        ]
+      },
+      {
+        "insert": [
+          12,
+          22
+        ]
+      },
+      {
+        "copy": [
+          82,
+          131
+        ]
+      }
+    ],
+    "result": "fafcca600cb81748cbeec7af01ed8e5dec331618c70b072447046f993bb2c0c0"
+  },
+  "Source/AIAssistant/Private/AIAssistantAgentProcessDelegate.h": {
+    "base": {
+      "version": 59,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantAgentProcessDelegate.h",
+      "sha256": "d53aa99e8ee520235295ee2f086ae2b48497601ad8682b5c496765b34ae651e8"
+    },
+    "operations": [
+      {
+        "copy": [
+          0,
+          20
+        ]
+      },
+      {
+        "insert": [
+          0,
+          3
+        ]
+      },
+      {
+        "copy": [
+          30,
+          82
+        ]
+      },
+      {
+        "insert": [
+          3,
+          4
+        ]
+      },
+      {
+        "copy": [
+          83,
+          88
+        ]
+      },
+      {
+        "insert": [
+          4,
+          5
+        ]
+      },
+      {
+        "copy": [
+          89,
+          91
+        ]
+      },
+      {
+        "insert": [
+          5,
+          6
+        ]
+      },
+      {
+        "copy": [
+          92,
+          95
+        ]
+      },
+      {
+        "insert": [
+          6,
+          7
+        ]
+      },
+      {
+        "copy": [
+          96,
+          97
+        ]
+      },
+      {
+        "insert": [
+          7,
+          11
+        ]
+      },
+      {
+        "copy": [
+          97,
+          98
+        ]
+      },
+      {
+        "insert": [
+          11,
+          18
+        ]
+      },
+      {
+        "copy": [
+          98,
+          157
+        ]
+      }
+    ],
+    "result": "beca0aa451b20aee3354ace20be6b357fc63418af8ee7c062c79d1072bd06f7e"
+  },
+  "Source/AIAssistant/Private/AIAssistantAgentProcessHost.cpp": {
+    "base": {
+      "version": 59,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantAgentProcessHost.cpp",
+      "sha256": "a62758d1abca08e34f9d2a42cacd287f1d6e81a375699df4ec688380e39a0670"
+    },
+    "operations": [
+      {
+        "copy": [
+          0,
+          230
+        ]
+      },
+      {
+        "insert": [
+          0,
+          1
+        ]
+      },
+      {
+        "copy": [
+          232,
+          396
+        ]
+      },
+      {
+        "insert": [
+          1,
+          2
+        ]
+      },
+      {
+        "copy": [
+          397,
+          402
+        ]
+      }
+    ],
+    "result": "a8a09ec76693821be32b0de725a6a665a787d6d028ca9863a8de1b299cad675a"
+  },
+  "Source/AIAssistant/Private/AIAssistantAgentProcessHost.h": {
+    "base": {
+      "version": 59,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantAgentProcessHost.h",
+      "sha256": "6d3c04e2fd253277f77e99e40400e4f84dde3cf3c0b0102a6b55ae7ef478b9cd"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantAssetTypes.h": {
+    "base": {
+      "version": 59,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Public/AIAssistantAssetTypes.h",
+      "sha256": "798855ae90a9a340e89667fb40102adccaf05a856d0162b41098c9d3e65172f9"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantCommands.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantCommands.cpp",
+      "sha256": "cc83859ff633f56558e9bffc3be7a54669e0d8567a23d073de9804f3629d7ffd"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantCommands.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantCommands.h",
+      "sha256": "1bb6f468ceae6c61adf548ebd8975ce6df088041363dbace552b6cd2d7410f8c"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantConfig.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantConfig.cpp",
+      "sha256": "a7a1adb4e5cf33874edf2eec903c0affa32049637619ac795930cfd9c298115a"
+    },
+    "operations": [
+      {
+        "copy": [
+          0,
+          17
+        ]
+      },
+      {
+        "insert": [
+          0,
+          1
+        ]
+      },
+      {
+        "copy": [
+          18,
+          86
+        ]
+      }
+    ],
+    "result": "ea8adeaa906360707fa78368bafbb9e18af9af18c79c865efc2d50b639600b37"
+  },
+  "Source/AIAssistant/Private/AIAssistantConfig.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantConfig.h",
+      "sha256": "2c208adfad3737252c463dd212f25a48679396d294252f5272bce815b816d5f0"
+    },
+    "operations": [
+      {
+        "copy": [
+          0,
+          11
+        ]
+      },
+      {
+        "other": [
+          14,
+          25
+        ]
+      },
+      {
+        "copy": [
+          11,
+          16
+        ]
+      },
+      {
+        "insert": [
+          0,
+          2
+        ]
+      },
+      {
+        "copy": [
+          16,
+          60
+        ]
+      }
+    ],
+    "result": "adc389c31683ad62b5f29080af703fcc214cf23d5adb2b7ad2cf40f724520724",
+    "other": {
+      "version": 59,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantConfig.h",
+      "sha256": "f0907c77cfd665e6bb6e8061886a4442aad989175323d6a8fea0106f4ffa294d"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantConsole.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantConsole.cpp",
+      "sha256": "9a7afef80a23e592befb4670c76e2a6a51e33d98a28810c60a656a2fc0ae4d93"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantConsole.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantConsole.h",
+      "sha256": "c7f196f2dce3f883310bd702a7788d405aee4e2428d2db3485583c446c639736"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantConversationReadyExecutor.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantConversationReadyExecutor.cpp",
+      "sha256": "9ed7aaef6ca43457be78b0f9009190d56dfd16ca59dbd4ebdb85c096201c7903"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantConversationReadyExecutor.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantConversationReadyExecutor.h",
+      "sha256": "2dfe07909de1d473933fec9769e11058f8106e430a1e0584f83274f439fa9da9"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantCurrentConfig.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantCurrentConfig.cpp",
+      "sha256": "55675aabbc50869e3977834bc98bbf27c651cc2e7654e88e4446a00808278f5c"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantCurrentConfig.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantCurrentConfig.h",
+      "sha256": "035c8fcf61f68aecc604c7783f25e8b23e119295bd9c074aef28bc7eb171bed0"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantEnum.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantEnum.h",
+      "sha256": "7a703c5a1fed6a82cd97f3ded4d3054a7b0d5f3b79fd7975a2f7513eb8272f0a"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantExecuteWhenReady.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantExecuteWhenReady.cpp",
+      "sha256": "e035b47dba4533a15129c13f10edf9cb55b461f59bc9e715b8e63e84ede98250"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantExecuteWhenReady.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantExecuteWhenReady.h",
+      "sha256": "1d2a90a7774e05ca088d2094bf48b7bc037e1867a94e50c8e73fda516d56aec9"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantFileLockManager.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantFileLockManager.cpp",
+      "sha256": "c4dbffb4dafaa7cd186e8cd07c1f1ff2ab9723a54169802cc76e1cf23d9ef26b"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantFileLockManager.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantFileLockManager.h",
+      "sha256": "e3553e1d83115d0c83c9b7db15bbd97a0992e9850771ab2351608b02bf92b2d6"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantInputProcessor.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantInputProcessor.cpp",
+      "sha256": "7b0c2f805603def8cbbcfebdb594376f4db35e76655504ff80e5fd979961ae51"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantInputProcessor.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantInputProcessor.h",
+      "sha256": "4d9ddf544156edf31a0da34cd566fa820764d183e940732b1605c9b861825b93"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantJsonVariantSerializer.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantJsonVariantSerializer.h",
+      "sha256": "d4e5ba1fc0936a4761bdbb0f97e1b59bc8d2b0b7f1945bb2657646cd4d5fdc5b"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantLog.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantLog.cpp",
+      "sha256": "8be5c3294928542195c93d6dda53632d5bb81e927b78328e7f72ef19972f36db"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantLog.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantLog.h",
+      "sha256": "af1b1623759e4b733068807dbc14741a5766121e21221bdb68842407707b3e5f"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantRunSequential.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantRunSequential.h",
+      "sha256": "4c612132e183b89a2910dce340aae1fd80f789737599ebd14220713e20d79e57"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantSlateQuerier.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantSlateQuerier.cpp",
+      "sha256": "a9b2295b71f315a36e1da0105be5c23d5619f305ce662be399be8c089668294d"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantSlateQuerier.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantSlateQuerier.h",
+      "sha256": "5af4db01e054e24eb796809f06dedb0f4e09b2cc0cc1476cf396fd9a06890152"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantSlateQuerierUtils.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantSlateQuerierUtils.cpp",
+      "sha256": "4509aae05aac13de98a6c82b88ecf13263065846c29d50f58de214d91cf539cb"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantSlateQuerierUtils.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantSlateQuerierUtils.h",
+      "sha256": "cfa682bba4ed0cb516d04af81686d05fde2fb002689e039d0c185b639348ddb4"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantSlateQuerierUtilsTypeSearch.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantSlateQuerierUtilsTypeSearch.cpp",
+      "sha256": "ec8c1f48cbe64068fd80dcc482ad720aaf6ab30eba8732665c6854ac8ea0a3ba"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantSlateQuerierUtilsTypeSearch.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantSlateQuerierUtilsTypeSearch.h",
+      "sha256": "475e47449feb15ff9bd2e815635dc6c66bc6f29e32d644c80f0c2e3efbe405f9"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantStyle.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantStyle.cpp",
+      "sha256": "2e8a2a2b7f2d1675dfdf48c1d905eb0e3e60a6f7f519349167db82381941d23b"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantStyle.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantStyle.h",
+      "sha256": "95c97c7037e050b2bd1d48335135cd75bfa239b491863ed5300bb9a771ff2ccc"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantSubsystem.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantSubsystem.cpp",
+      "sha256": "87c8a02e57c16207cab4d8d81c056e89f2e4157d211d3125600c1bf7b0546000"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantSubsystem.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantSubsystem.h",
+      "sha256": "2e041b93166494cd081f3ec0f64a428dfde40cd7b8e1fe492d66fd1c7e7e1d2e"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantTextMessage.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantTextMessage.cpp",
+      "sha256": "c106f5f21b64e2ba7c77da74d26b0286e64979039dbdb54e5308360f71a4c831"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantTextMessage.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantTextMessage.h",
+      "sha256": "8e1239f0ba3fb02130e2d18e2a3b6e0af18af7827a11394628356da630988f91"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantToolResponse.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantToolResponse.cpp",
+      "sha256": "963fe5b206a948d45bbb4e1fac05a7baba53c7484e14190f2477fbe44e0d82a5"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantToolResponse.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantToolResponse.h",
+      "sha256": "5d8a8cc97ccc6af541694a5bef36614d2b23cd77ba6b70b5ee51a287a7f0a9e4"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantToolset.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantToolset.cpp",
+      "sha256": "34f81eedbffaf1d025776398d0ca200146fb6ab595c495b5e3b08bc7713040e8"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantToolset.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantToolset.h",
+      "sha256": "54f88e3898fec142c9ca6ba345f5845b6f9ffe31cc2652f6a3e0f7b21941b7f4"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantTransactionBufferManager.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantTransactionBufferManager.cpp",
+      "sha256": "dbc47405b9e740441fb8a5bc9f40beef2cc8a73154c3a07e100a86d04dc8995f"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantTransactionBufferManager.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantTransactionBufferManager.h",
+      "sha256": "508ce5dd2b25b74a23e5155a0d8cfce0fd0b6122af8ceb9116f756a290c67913"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantTypes.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantTypes.h",
+      "sha256": "f4a2311ab74fa74fa51c947b646447620cb99aa3dcc861b3965fc11776cc1f01"
+    },
+    "operations": [
+      {
+        "copy": [
+          0,
+          341
+        ]
+      },
+      {
+        "insert": [
+          0,
+          10
+        ]
+      },
+      {
+        "copy": [
+          341,
+          353
+        ]
+      },
+      {
+        "insert": [
+          10,
+          12
+        ]
+      },
+      {
+        "copy": [
+          353,
+          359
+        ]
+      },
+      {
+        "insert": [
+          12,
+          14
+        ]
+      },
+      {
+        "copy": [
+          359,
+          460
+        ]
+      }
+    ],
+    "result": "e16c10e14f2e550f350bd950513afd69dac6e1b9dbae52815b9c6646aa03cf5e"
+  },
+  "Source/AIAssistant/Private/AIAssistantWebApi.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantWebApi.cpp",
+      "sha256": "1ca0842643457b99511dd2b3fc88b122618bff8dbe5f65df6d5c344445f16483"
+    },
+    "operations": [
+      {
+        "copy": [
+          0,
+          97
+        ]
+      },
+      {
+        "other": [
+          261,
+          266
+        ]
+      },
+      {
+        "copy": [
+          97,
+          278
+        ]
+      }
+    ],
+    "result": "d5a6fd4cb61f005a14789598793c5ad00b06859178ab526adcafa744d6ceadde",
+    "other": {
+      "version": 59,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantWebApi.cpp",
+      "sha256": "a73719d30ccc018b0487645a64a126db1bbab77162fa4fd4f29ce6b4dfebf72b"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantWebApi.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantWebApi.h",
+      "sha256": "bec2ae0f83a91499e49ac476792d871fc4753d76947107e8343f71ceb512212c"
+    },
+    "operations": [
+      {
+        "copy": [
+          0,
+          1
+        ]
+      },
+      {
+        "insert": [
+          0,
+          1
+        ]
+      },
+      {
+        "copy": [
+          1,
+          17
+        ]
+      },
+      {
+        "insert": [
+          1,
+          3
+        ]
+      },
+      {
+        "copy": [
+          17,
+          43
+        ]
+      },
+      {
+        "other": [
+          121,
+          123
+        ]
+      },
+      {
+        "copy": [
+          43,
+          289
+        ]
+      },
+      {
+        "insert": [
+          3,
+          4
+        ]
+      },
+      {
+        "copy": [
+          289,
+          310
+        ]
+      }
+    ],
+    "result": "0e7371849aef9e062f27d9eff82c75ffc3377d530a516352dfe421c5b4e0717d",
+    "other": {
+      "version": 59,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantWebApi.h",
+      "sha256": "64207e44ac38870ad6d71b864dfea52d468b278646ab9fbe1274f8beb2a28958"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantWebApplication.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantWebApplication.cpp",
+      "sha256": "1de0c7137a7e29a06eba99a30ebb28c4a4643458bbc5cb3ca1f46d2f3a36e249"
+    },
+    "operations": [
+      {
+        "copy": [
+          0,
+          395
+        ]
+      },
+      {
+        "insert": [
+          0,
+          8
+        ]
+      },
+      {
+        "other": [
+          885,
+          887
+        ]
+      },
+      {
+        "copy": [
+          395,
+          813
+        ]
+      },
+      {
+        "other": [
+          31,
+          34
+        ]
+      },
+      {
+        "other": [
+          2222,
+          2228
+        ]
+      },
+      {
+        "insert": [
+          8,
+          9
+        ]
+      }
+    ],
+    "result": "b0ec737ed18f69caadcf1a88b8f1895db5a31631e48232ff98514c3709640524",
+    "other": {
+      "version": 59,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantWebApplication.cpp",
+      "sha256": "d9cba84ef4f7e89b27c7486d0f3a5bf9750a5e4c6b43e70bbec6f980625178e3"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantWebApplication.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantWebApplication.h",
+      "sha256": "470aa31e77dbbc5b9709df84c0fa087a852f061e6cdc37f40d50cb1c9daf4f31"
+    },
+    "operations": [
+      {
+        "copy": [
+          0,
+          47
+        ]
+      },
+      {
+        "insert": [
+          0,
+          3
+        ]
+      },
+      {
+        "copy": [
+          47,
+          243
+        ]
+      },
+      {
+        "insert": [
+          3,
+          4
+        ]
+      }
+    ],
+    "result": "139025a5391e96ee8f5ee3b88f4405d263cb8883aadf9f13b235a384b6c81328"
+  },
+  "Source/AIAssistant/Private/AIAssistantWebBrowser.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantWebBrowser.cpp",
+      "sha256": "398eaea59e3e0cf137b3ea31226fec274257ba9a6a4a522b050872b35812ac18"
+    },
+    "operations": [
+      {
+        "copy": [
+          0,
+          3
+        ]
+      },
+      {
+        "insert": [
+          0,
+          8
+        ]
+      },
+      {
+        "copy": [
+          3,
+          27
+        ]
+      },
+      {
+        "other": [
+          93,
+          96
+        ]
+      },
+      {
+        "insert": [
+          8,
+          42
+        ]
+      },
+      {
+        "other": [
+          786,
+          790
+        ]
+      },
+      {
+        "insert": [
+          42,
+          43
+        ]
+      },
+      {
+        "other": [
+          795,
+          799
+        ]
+      },
+      {
+        "insert": [
+          43,
+          44
+        ]
+      },
+      {
+        "other": [
+          804,
+          816
+        ]
+      },
+      {
+        "insert": [
+          44,
+          47
+        ]
+      },
+      {
+        "other": [
+          816,
+          819
+        ]
+      },
+      {
+        "insert": [
+          47,
+          54
+        ]
+      },
+      {
+        "copy": [
+          27,
+          94
+        ]
+      },
+      {
+        "insert": [
+          54,
+          55
+        ]
+      },
+      {
+        "copy": [
+          94,
+          154
+        ]
+      },
+      {
+        "insert": [
+          55,
+          56
+        ]
+      },
+      {
+        "copy": [
+          154,
+          200
+        ]
+      },
+      {
+        "insert": [
+          56,
+          57
+        ]
+      },
+      {
+        "copy": [
+          200,
+          203
+        ]
+      },
+      {
+        "insert": [
+          57,
+          99
+        ]
+      },
+      {
+        "copy": [
+          204,
+          215
+        ]
+      },
+      {
+        "insert": [
+          99,
+          102
+        ]
+      },
+      {
+        "copy": [
+          215,
+          231
+        ]
+      },
+      {
+        "insert": [
+          102,
+          112
+        ]
+      },
+      {
+        "copy": [
+          231,
+          369
+        ]
+      }
+    ],
+    "result": "08863ec0da6aefd2744dd215dbf645db656a0ebd9c46e6a11eb2f919f581684a",
+    "other": {
+      "version": 59,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantWebBrowser.cpp",
+      "sha256": "3ffb490d27be904c3cd4ec8010e3300ece5394bacfe64db2984ff417dcc1e7ce"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantWebBrowser.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantWebBrowser.h",
+      "sha256": "0a0d11e675fd31aa15622e0736afb4338d2b4348d74ff06b8e1a069a976a2c52"
+    },
+    "operations": [
+      {
+        "copy": [
+          0,
+          13
+        ]
+      },
+      {
+        "insert": [
+          0,
+          3
+        ]
+      },
+      {
+        "copy": [
+          13,
+          74
+        ]
+      },
+      {
+        "insert": [
+          3,
+          6
+        ]
+      },
+      {
+        "copy": [
+          74,
+          98
+        ]
+      },
+      {
+        "insert": [
+          6,
+          26
+        ]
+      },
+      {
+        "copy": [
+          98,
+          130
+        ]
+      }
+    ],
+    "result": "f152e0b7a26ba12390fc9b6806236febcfdb0da69b98de99e836a71c431d6c97"
+  },
+  "Source/AIAssistant/Private/AIAssistantWebConnectionWidget.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantWebConnectionWidget.cpp",
+      "sha256": "3dc7b69858b23d1e6d722b54a0d258804cf01264bf58bf9efbcc3f5d89d7738b"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantWebConnectionWidget.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantWebConnectionWidget.h",
+      "sha256": "56bbf5084f69ea171db35a406c83eb5bc4a51c65c70f2e7409c80b06e0aac153"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantWebJavaScriptDelegateBinder.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantWebJavaScriptDelegateBinder.cpp",
+      "sha256": "52f2fcfe18a81b770587e701f93ee0b922aae00c2b074e1da5c576011a4ffff6"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantWebJavaScriptDelegateBinder.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantWebJavaScriptDelegateBinder.h",
+      "sha256": "b6313183b3529ebc8c3513079719123330f8bb74c51f5845dadc6e4daeee750a"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantWebJavaScriptExecutor.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantWebJavaScriptExecutor.h",
+      "sha256": "5b8c7d4b11f5fed57c03c7be9507bc34959e55b312dcaf609d96debc7a6145e4"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantWebJavaScriptResultDelegate.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantWebJavaScriptResultDelegate.cpp",
+      "sha256": "ffbdfd5db09491ab240dde41b00d597b9047c05084d57f70ccae2754e3515ee9"
+    }
+  },
+  "Source/AIAssistant/Private/AIAssistantWebJavaScriptResultDelegate.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/AIAssistantWebJavaScriptResultDelegate.h",
+      "sha256": "f85bdd70f17b2b8411b95a797a62d4df04cc2286eb91507b49d1cc2b28d8fde9"
+    }
+  },
+  "Source/AIAssistant/Private/CodexProcess/BackportInteractiveProcess.cpp": {
+    "base": {
+      "version": 59,
+      "path": "Engine/Source/Runtime/Core/Private/Misc/InteractiveProcess.cpp",
+      "sha256": "22843c85846b9ef536bd0817bba5dd9667886068aa55d9a4e5145712de88a438",
+      "substitutions": [
+        [
+          "FInteractiveProcess",
+          "FBackportInteractiveProcess"
+        ],
+        [
+          "CORE_API ",
+          ""
+        ],
+        [
+          "Misc/InteractiveProcess.h",
+          "CodexProcess/BackportInteractiveProcess.h"
+        ],
+        [
+          "Misc/InteractiveProcessOutputQueue.h",
+          "CodexProcess/BackportInteractiveProcessOutputQueue.h"
+        ],
+        [
+          "LogInteractiveProcess",
+          "LogAssistantInteractiveProcess"
+        ],
+        [
+          "FOnInteractiveProcess",
+          "FOnAssistantInteractiveProcess"
+        ],
+        [
+          "UE::Private::InteractiveProcess",
+          "UE::Private::BackportInteractiveProcess"
+        ]
+      ]
+    },
+    "operations": [
+      {
+        "copy": [
+          0,
+          777
+        ]
+      }
+    ],
+    "result": "bbcbbbdf5b8e6f8d8909b93ee85aba7a18eeaa991f0c44dc19484df3acc094a4"
+  },
+  "Source/AIAssistant/Private/CodexProcess/BackportInteractiveProcess.h": {
+    "base": {
+      "version": 59,
+      "path": "Engine/Source/Runtime/Core/Public/Misc/InteractiveProcess.h",
+      "sha256": "80adaa6ac75f7bce568a6a63c54a46e47e6fa91c302a2d00efd3214312c325ca",
+      "substitutions": [
+        [
+          "FInteractiveProcess",
+          "FBackportInteractiveProcess"
+        ],
+        [
+          "CORE_API ",
+          ""
+        ],
+        [
+          "Misc/InteractiveProcess.h",
+          "CodexProcess/BackportInteractiveProcess.h"
+        ],
+        [
+          "Misc/InteractiveProcessOutputQueue.h",
+          "CodexProcess/BackportInteractiveProcessOutputQueue.h"
+        ],
+        [
+          "LogInteractiveProcess",
+          "LogAssistantInteractiveProcess"
+        ],
+        [
+          "FOnInteractiveProcess",
+          "FOnAssistantInteractiveProcess"
+        ],
+        [
+          "UE::Private::InteractiveProcess",
+          "UE::Private::BackportInteractiveProcess"
+        ]
+      ]
+    },
+    "operations": [
+      {
+        "copy": [
+          0,
+          18
+        ]
+      },
+      {
+        "copy": [
+          21,
+          270
+        ]
+      }
+    ],
+    "result": "77e09c216354aad1210e7a028337bda7415ceffd75f72e041940a2279e7f2a8b"
+  },
+  "Source/AIAssistant/Private/CodexProcess/BackportInteractiveProcessOutputQueue.h": {
+    "base": {
+      "version": 59,
+      "path": "Engine/Source/Runtime/Core/Private/Misc/InteractiveProcessOutputQueue.h",
+      "sha256": "9e22ac3a2cf41c34f8d6336317aeb06052d6da76a4e823cc320f7e50befaad82",
+      "substitutions": [
+        [
+          "FInteractiveProcess",
+          "FBackportInteractiveProcess"
+        ],
+        [
+          "CORE_API ",
+          ""
+        ],
+        [
+          "Misc/InteractiveProcess.h",
+          "CodexProcess/BackportInteractiveProcess.h"
+        ],
+        [
+          "Misc/InteractiveProcessOutputQueue.h",
+          "CodexProcess/BackportInteractiveProcessOutputQueue.h"
+        ],
+        [
+          "LogInteractiveProcess",
+          "LogAssistantInteractiveProcess"
+        ],
+        [
+          "FOnInteractiveProcess",
+          "FOnAssistantInteractiveProcess"
+        ],
+        [
+          "UE::Private::InteractiveProcess",
+          "UE::Private::BackportInteractiveProcess"
+        ]
+      ]
+    },
+    "operations": [
+      {
+        "copy": [
+          0,
+          39
+        ]
+      }
+    ],
+    "result": "27722b9c84551ee553b5cc1a76f00fc86d1afe1568f5809ee962c18dedb2b5b3"
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantConfigTest.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantConfigTest.cpp",
+      "sha256": "83b44911ba70c84ada06a89cb8ae106586a012440610f621f0b1e8eeab36e6fa"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantConsoleTest.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantConsoleTest.cpp",
+      "sha256": "7b96cbfe6ef45f99a3ff39b31c286a7a2be0a0d3bce7a1fc0031ab8847eda82b"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantConversationReadyExecutorTest.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantConversationReadyExecutorTest.cpp",
+      "sha256": "b004ce5211d48ea9e5a735263e25e960ce0bf596e9dc779d86282f44a794cc78"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantCurrentConfigTest.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantCurrentConfigTest.cpp",
+      "sha256": "42da0901fef74a6db26a2663c6088ad74e7f415019b19a839f697306474760a2"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantEnumTest.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantEnumTest.cpp",
+      "sha256": "3bd0f6f4fc6011de6129181523b32c9d5ac44bd7a1034717813269952cd92c87"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantExecuteWhenReadyTest.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantExecuteWhenReadyTest.cpp",
+      "sha256": "fa45e441b5f54415143c3a6d02adcf70593b191c9ee0c05d7f0e225d5fbb0fab"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantFakeExecuteWhenReady.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantFakeExecuteWhenReady.cpp",
+      "sha256": "3989427abdb5131af53a9f98a6fe1ce1962d37788d36117314a826ece9307ea8"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantFakeExecuteWhenReady.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantFakeExecuteWhenReady.h",
+      "sha256": "74303e5576c15a0d7c2713b5ae412f09abfd1f2633142faf3a1796e790b67d2b"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantFakeToolset.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantFakeToolset.cpp",
+      "sha256": "39aa373e774acd557a7d987a429304a4b03088ca6cb5998f33bbdb0ee1f1d75e"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantFakeToolset.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantFakeToolset.h",
+      "sha256": "b49d40e410a10936e47e61ca534037b2a045652de19501d7835069432aa17579"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantFakeWebApi.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantFakeWebApi.cpp",
+      "sha256": "ffe49b786748d6a721a36227ce19771a4ec6d0880d9eecc339e07d164a8be1fd"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantFakeWebApi.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantFakeWebApi.h",
+      "sha256": "9a4a92c39386de2ed5c7e243a1e2aae5d468d9055ba99757c8d98d55b8feca43"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantFakeWebJavaScriptDelegateBinder.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantFakeWebJavaScriptDelegateBinder.h",
+      "sha256": "a3470c921924bf0a54b5c1b81acd94c05b40ae526dc11424c1257120af497cbe"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantFakeWebJavaScriptExecutor.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantFakeWebJavaScriptExecutor.h",
+      "sha256": "1237a6722213eabc42fb0df85dda713213fd75a5e88b46dc144833b646242484"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantFileLockManagerTest.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantFileLockManagerTest.cpp",
+      "sha256": "5689c3defbb276c8042858fb2d18d52754945785afd791ef03a77e64870627c3"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantJsonVariantSerializerTest.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantJsonVariantSerializerTest.cpp",
+      "sha256": "bc3df0fdff72072d2b1d4f5f3c4d4103c9a1e75bbeb9fe449f904c756d964c4b"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantMessageUtils.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantMessageUtils.cpp",
+      "sha256": "7c2a1f79efb293b31dcb524b722455e77c7edc132ad21803e42101d1a6911815"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantMessageUtils.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantMessageUtils.h",
+      "sha256": "7f3a8e2d1cbb40f92a2e56b334e3216f89d694b9131f900bb51e0244e34b5c45"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantRunSequentialTest.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantRunSequentialTest.cpp",
+      "sha256": "56c022760048050012ae296503587373df50b629038a3d45cd2e4ff62517cb06"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantSequentialToolCallProcessorTest.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantSequentialToolCallProcessorTest.cpp",
+      "sha256": "08629da444ac41636b6eb5dc5548b92a9e93575c3e39f664d71a835b44ec4e39"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantSlateQuerierTest.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantSlateQuerierTest.cpp",
+      "sha256": "ade5fba1abd714cca614da34da617dd3ee4c54a88ff742cbf5729a1dc13eb75a"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantSlateQuerierTestHarness.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantSlateQuerierTestHarness.cpp",
+      "sha256": "396d21773a160bbe5a0755b24ab7bbd523202d10926675b63bdedda1e6783e58"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantSlateQuerierTestHarness.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantSlateQuerierTestHarness.h",
+      "sha256": "36edd716827c07b92c07547249d45286b863e8a0b30f73f47f72dec5fccc7162"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantSlateQuerierUtilsTest.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantSlateQuerierUtilsTest.cpp",
+      "sha256": "b2d9f1d6c9a478f87d5dfa0cf894cef4ae0e692b9938ce9c27ab1086dc64d7f7"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantSlateQuerierUtilsTypeSearchTest.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantSlateQuerierUtilsTypeSearchTest.cpp",
+      "sha256": "5b24e46d29e0b7bf112758301ea46def664aa22244eabc1a085a48e3986f1748"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantTemporaryDirectory.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantTemporaryDirectory.cpp",
+      "sha256": "ce55ffefd5491a501a7411f4d8d6d1f62789f81b4cb0220b16b77e82bbc0d0eb"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantTemporaryDirectory.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantTemporaryDirectory.h",
+      "sha256": "c471c059425c3f7682b516c1bed3afda32d20c5a2d38ebee626b2329a9011d88"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantTestFlags.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantTestFlags.h",
+      "sha256": "598037b08f8a0cc6c01a33c2858e4f406f0e1a9caf668d948c958c4d61321e60"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantTestObject.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantTestObject.h",
+      "sha256": "6083e20dccf7a62040b5125f2d2f12288d71629cdd43b85c80c04676fe27a6ec"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantToolsetTest.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantToolsetTest.cpp",
+      "sha256": "35ebd4a404a6915206294886fe1b6216d802ef15980a1ba8a619ac9ba4afd3c5"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantTransactionBufferManagerTest.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantTransactionBufferManagerTest.cpp",
+      "sha256": "4eec35355d58f17e9e163dc936abfa7dce015b9d26200a03b4dddc644497662c"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantTypesTest.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantTypesTest.cpp",
+      "sha256": "75ba88811f8f22f24a4f7aa5708e819f871523adf9b802f5d683fe2d3ae06fc0"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantUefnModeConsoleVar.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantUefnModeConsoleVar.cpp",
+      "sha256": "8a209088f34c770d3adf8258028266bb4fc2b3fbe15b360a5dee9c2f0c556ec7"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantUefnModeConsoleVar.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantUefnModeConsoleVar.h",
+      "sha256": "f4fbd2ca83546f50db69131380650de73f30902ab64195b3bf860eb9a8f29b44"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantWebApplicationTest.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantWebApplicationTest.cpp",
+      "sha256": "8913f5fc9ee21e059eb5d9ab805d5d73ec6568f083485100e79e2494d63daee8"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantWebConnectionTest.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantWebConnectionTest.cpp",
+      "sha256": "3a9db6b559c5cd9eb764e89f922e54cc93111e8bc9123e96901390e8f137bb99"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantWebJavaScriptDelegateBinderTest.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantWebJavaScriptDelegateBinderTest.cpp",
+      "sha256": "d9d20c1d39a6c78cdacc474ec4d5fd67fed7e21ed82474819d416c58da9eb07e"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantWebJavaScriptResultDelegateAccessor.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantWebJavaScriptResultDelegateAccessor.h",
+      "sha256": "d6fec5f6c70c9b1ce7b84220e68c2b29f14f2e472a305b897176439c386729ea"
+    }
+  },
+  "Source/AIAssistant/Private/Tests/AIAssistantWebJavaScriptResultDelegateTest.cpp": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Private/Tests/AIAssistantWebJavaScriptResultDelegateTest.cpp",
+      "sha256": "672f0b57252a79e3754886535cbd68534f001ba5620b93b0ec548223bbff3c7a"
+    }
+  },
+  "Source/AIAssistant/Public/AIAssistantConversationId.h": {
+    "base": {
+      "version": 58,
+      "path": "Engine/Plugins/Experimental/AIAssistant/Source/AIAssistant/Public/AIAssistantConversationId.h",
+      "sha256": "d3083ab23ea7e00d30430be7ee64a317cf06228bc5f192cd8b0ea1833c3cb648"
+    }
+  }
+}
